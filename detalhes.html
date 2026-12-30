@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Detalhes do imóvel | AltoTrama Imóveis</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+    <header class="cabecalho">
+      <div class="container cabecalho-conteudo">
+        <a class="marca" href="index.html">AltoTrama Imóveis</a>
+        <nav aria-label="Navegação principal">
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="imoveis.html">Imóveis</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container" id="conteudo" tabindex="-1">
+      <p><a href="imoveis.html">Voltar ao catálogo</a></p>
+      <h1 id="titulo">Detalhes do imóvel</h1>
+      <noscript><p>Ative o JavaScript para consultar os detalhes do imóvel.</p></noscript>
+      <p id="estado" role="status"></p>
+      <section id="imovel" aria-labelledby="titulo" hidden>
+        <p id="descricao-imovel"></p>
+        <dl class="ficha" id="ficha-imovel"></dl>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <div class="container">
+        <p>Projeto demonstrativo da agência RumoTela. Todos os dados são fictícios.</p>
+      </div>
+    </footer>
+  </body>
+</html>

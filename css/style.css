@@ -1,0 +1,140 @@
+:root {
+  --grafite: #292C32;
+  --terracota: #BB6348;
+  --bege-suave: #EEE1D9;
+  --branco: #FFFFFF;
+  --largura-conteudo: 68rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  color: var(--grafite);
+  background: var(--branco);
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--grafite);
+  outline-offset: 3px;
+}
+
+.container {
+  width: min(100% - 2rem, var(--largura-conteudo));
+  margin-inline: auto;
+}
+
+.cabecalho,
+.rodape {
+  background: var(--bege-suave);
+}
+
+.cabecalho {
+  border-block-start: 0.25rem solid var(--terracota);
+}
+
+.cabecalho-conteudo,
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+}
+
+.cabecalho-conteudo {
+  justify-content: space-between;
+  padding-block: 0.75rem;
+}
+
+nav ul,
+.catalogo {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a,
+.marca,
+.acao {
+  display: inline-block;
+  padding-block: 0.4rem;
+}
+
+.marca,
+[aria-current="page"] {
+  font-weight: 700;
+}
+
+main {
+  flex: 1;
+  padding-block: clamp(2rem, 5vw, 4rem);
+}
+
+h1,
+h2 {
+  line-height: 1.2;
+}
+
+h1 {
+  margin-block-start: 0;
+}
+
+.acao {
+  padding-inline: 1rem;
+  border: 1px solid var(--grafite);
+  background: var(--bege-suave);
+}
+
+.catalogo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+}
+
+.catalogo article {
+  height: 100%;
+  padding: 1rem;
+  border: 1px solid var(--bege-suave);
+  border-block-start: 0.2rem solid var(--terracota);
+}
+
+.catalogo h2 {
+  margin-block-start: 0;
+}
+
+.ficha dt {
+  font-weight: 700;
+}
+
+.ficha dd {
+  margin: 0 0 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+.rodape {
+  padding-block: 0.5rem;
+}
+
+.pular {
+  position: absolute;
+  inset: 0 auto auto 1rem;
+  padding: 0.5rem;
+  background: var(--branco);
+  transform: translateY(-120%);
+}
+
+.pular:focus {
+  transform: translateY(0);
+}

@@ -1,0 +1,10 @@
+# Arquivos locais do sistema
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Configuração local e registros
+.env
+.env.*
+!.env.example
+*.log

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "apartamento-terracos-do-vale",
+    "titulo": "Apartamento Terraços do Vale",
+    "tipo": "Apartamento",
+    "endereco": "Alameda dos Cedros de Ônix, 125",
+    "bairro": "Jardim da Arandela",
+    "preco": 485000,
+    "area": 78,
+    "quartos": 2,
+    "descricao": "Apartamento com varanda, sala integrada à cozinha e espaço para uma pequena estação de trabalho."
+  },
+  {
+    "id": "casa-patio-das-nuvens",
+    "titulo": "Casa Pátio das Nuvens",
+    "tipo": "Casa",
+    "endereco": "Rua dos Ipês de Cobre, 46",
+    "bairro": "Vila Horizonte de Argila",
+    "preco": 720000,
+    "area": 142,
+    "quartos": 3,
+    "descricao": "Casa térrea com pátio interno, cozinha aberta e jardim nos fundos."
+  }
+]
