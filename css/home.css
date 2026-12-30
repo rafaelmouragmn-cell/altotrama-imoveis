@@ -1,0 +1,626 @@
+@font-face {
+  font-family: "Inter";
+  src: url("../assets/fontes/inter-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Manrope";
+  src: url("../assets/fontes/manrope-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600 800;
+  font-display: swap;
+}
+
+.home {
+  --fonte-titulos: "Manrope", system-ui, sans-serif;
+  --fonte-texto: "Inter", system-ui, sans-serif;
+  --terracota-escuro: #99462F;
+  --terracota-hover: #803823;
+  --bege-claro: color-mix(in srgb, var(--bege-suave) 65%, var(--branco));
+  --borda: #DDD5D0;
+  --margem-lateral: clamp(1rem, 2.8vw, 3rem);
+  --largura-conteudo: 76rem;
+  font-family: var(--fonte-texto);
+}
+
+.home [hidden] {
+  display: none;
+}
+
+.home .container {
+  width: min(100% - 2 * var(--margem-lateral), var(--largura-conteudo));
+}
+
+.home main {
+  padding: 0;
+}
+
+.home h1,
+.home h2,
+.home h3 {
+  font-family: var(--fonte-titulos);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+
+.home button,
+.home select {
+  font: inherit;
+}
+
+.home .icone {
+  width: 1.4rem;
+  height: 1.4rem;
+  flex: none;
+}
+
+.home .pular {
+  z-index: 5;
+}
+
+.visualmente-oculto {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.home .botao {
+  display: inline-flex;
+  min-height: 3rem;
+  justify-content: center;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.55rem 1.15rem;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  color: var(--branco);
+  background-color: var(--terracota-escuro);
+  font-weight: 650;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 160ms ease;
+}
+
+.home .botao:hover {
+  background-color: var(--terracota-hover);
+}
+
+.home-cabecalho {
+  background: var(--branco);
+}
+
+.home-cabecalho-conteudo {
+  display: grid;
+  min-height: 4.85rem;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: clamp(1rem, 5vw, 5rem);
+}
+
+.home-marca,
+.marca-rodape {
+  display: block;
+}
+
+.home-marca img,
+.marca-rodape img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.home-marca {
+  width: clamp(10rem, 24vw, 16rem);
+}
+
+.home-menu,
+.home-menu ul {
+  display: flex;
+  align-items: center;
+}
+
+.home-menu {
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.home-menu ul {
+  flex-wrap: wrap;
+  justify-content: center;
+  flex: 1;
+  gap: 0 clamp(0.65rem, 2.7vw, 2.5rem);
+}
+
+.home-menu li a {
+  position: relative;
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  padding-inline: 0.2rem;
+  color: inherit;
+  text-decoration: none;
+}
+
+.home-menu li a:hover {
+  text-decoration: underline;
+}
+
+.home-menu a[aria-current="page"]::after {
+  position: absolute;
+  inset: auto 0 0.15rem;
+  height: 0.18rem;
+  background: var(--terracota);
+  content: "";
+}
+
+.home .botao-contato {
+  min-height: 2.75rem;
+  white-space: nowrap;
+}
+
+.home .menu-alternar {
+  display: none;
+}
+
+.hero,
+.institucional {
+  position: relative;
+  isolation: isolate;
+  background: var(--bege-claro);
+}
+
+.hero {
+  display: grid;
+  min-height: clamp(26rem, 50vw, 37rem);
+  align-items: center;
+}
+
+.hero-imagem,
+.institucional-imagem {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-imagem {
+  position: absolute;
+  inset: 0 0 0 auto;
+  z-index: -1;
+  width: 70%;
+  clip-path: polygon(35% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.hero::before,
+.hero::after {
+  position: absolute;
+  inset: auto auto 0 0;
+  z-index: -1;
+  height: 27%;
+  content: "";
+  pointer-events: none;
+}
+
+.hero::before {
+  width: 36%;
+  background: color-mix(in srgb, var(--terracota) 20%, var(--bege-suave));
+  clip-path: polygon(0 11%, 100% 100%, 0 100%);
+}
+
+.hero::after {
+  width: 26%;
+  background: var(--terracota);
+  clip-path: polygon(0 0, 100% 100%, 0 100%);
+}
+
+.hero-conteudo {
+  padding: clamp(3rem, 7vw, 6rem) 0 clamp(5rem, 12vw, 9rem);
+}
+
+.hero-texto {
+  max-width: min(44vw, 34rem);
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2.375rem, 5.1vw, 4.35rem);
+  line-height: 1.04;
+}
+
+.hero h1 span {
+  display: block;
+}
+
+.hero p {
+  max-width: min(35vw, 22rem);
+  margin: 1.05rem 0 1.7rem;
+  font-size: clamp(1.05rem, 1.9vw, 1.3rem);
+  line-height: 1.45;
+}
+
+.hero .botao {
+  min-height: 3.25rem;
+  padding-inline: 1.4rem;
+}
+
+.home-busca {
+  position: relative;
+  z-index: 1;
+  margin-block-start: -1.5rem;
+}
+
+.busca-imoveis {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+  align-items: stretch;
+  gap: 0.5rem;
+  padding: clamp(0.7rem, 1.65vw, 1rem);
+  border: 1px solid var(--borda);
+  border-radius: 1rem;
+  background: var(--branco);
+  box-shadow: 0 0.75rem 1.5rem rgb(41 44 50 / 11%);
+}
+
+.busca-campo {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 0.25rem;
+  padding-inline: 0.65rem;
+  border-inline-end: 1px solid var(--borda);
+}
+
+.busca-campo:last-of-type {
+  border-inline-end: 0;
+}
+
+.busca-campo > .icone {
+  color: var(--terracota-escuro);
+}
+
+.busca-campo select {
+  width: 100%;
+  min-width: 0;
+  min-height: 2.75rem;
+  padding-inline: 0.2rem;
+  border: 0;
+  color: var(--grafite);
+  background-color: var(--branco);
+}
+
+.destaques {
+  padding-block: clamp(2.75rem, 5.2vw, 4.75rem);
+}
+
+.titulo-secao {
+  margin: 0 0 1.55rem;
+  font-size: clamp(1.9rem, 4vw, 3rem);
+  line-height: 1.1;
+}
+
+.titulo-secao::after {
+  display: block;
+  width: 3.15rem;
+  height: 0.2rem;
+  margin-block-start: 0.9rem;
+  background: var(--terracota);
+  content: "";
+}
+
+.destaques-lista {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.8rem, 2vw, 1.5rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card-imovel {
+  height: 100%;
+}
+
+.card-link {
+  display: flex;
+  min-height: 100%;
+  flex-direction: column;
+  border: 1px solid var(--borda);
+  border-radius: 0.65rem;
+  color: var(--grafite);
+  background: var(--branco);
+  text-decoration: none;
+  transition: box-shadow 160ms ease, transform 160ms ease;
+}
+
+@media (hover: hover) {
+  .card-link:hover {
+    transform: translateY(-0.2rem);
+    box-shadow: 0 0.65rem 1.35rem rgb(41 44 50 / 12%);
+  }
+}
+
+.card-foto {
+  aspect-ratio: 3 / 2;
+  border-radius: 0.6rem 0.6rem 0 0;
+}
+
+.card-etiqueta {
+  position: absolute;
+  inset: 0.75rem auto auto 0.75rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 0.45rem;
+  color: var(--terracota-escuro);
+  background: var(--branco);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.card-corpo {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 0.75rem clamp(0.65rem, 1.5vw, 1.05rem) 1rem;
+}
+
+.card-corpo h3 {
+  margin: 0;
+  font-size: clamp(1.12rem, 2.05vw, 1.4rem);
+  line-height: 1.2;
+}
+
+.card-preco {
+  margin: 0.25rem 0 0.6rem;
+  color: var(--terracota-escuro);
+  font-size: clamp(1.03rem, 1.9vw, 1.35rem);
+  font-weight: 700;
+}
+
+.card-caracteristicas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0;
+  margin: auto 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.8rem;
+}
+
+.card-caracteristicas li + li {
+  margin-inline-start: 0.45rem;
+  padding-inline-start: 0.45rem;
+  border-inline-start: 1px solid var(--borda);
+}
+
+.institucional {
+  display: grid;
+  min-height: clamp(19rem, 29vw, 25rem);
+  align-items: center;
+}
+
+.institucional-imagem {
+  position: absolute;
+  inset: 0 auto 0 0;
+  z-index: -1;
+  width: 53%;
+  clip-path: polygon(0 0, 100% 0, 79% 100%, 0 100%);
+}
+
+.institucional-conteudo {
+  display: flex;
+  justify-content: flex-end;
+  padding-block: clamp(2.5rem, 5vw, 4.75rem);
+}
+
+.institucional-texto {
+  width: calc(50% - 1.2rem);
+  max-width: 35rem;
+}
+
+.institucional p {
+  margin: 0;
+  font-size: clamp(1rem, 1.7vw, 1.2rem);
+  line-height: 1.45;
+}
+
+.home-rodape {
+  color: var(--branco);
+  background: var(--grafite);
+}
+
+.home-rodape-conteudo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem clamp(1rem, 3vw, 2.5rem);
+  padding-block: 0.75rem;
+}
+
+.marca-rodape {
+  width: 10.5rem;
+  border-radius: 0.35rem;
+  background: var(--branco);
+}
+
+.home-rodape nav ul {
+  gap: 0 0.8rem;
+}
+
+.home-rodape p {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.home-rodape :focus-visible {
+  outline-color: var(--branco);
+}
+
+@media (min-width: 54.01rem) {
+  .hero-texto {
+    margin-inline-start: clamp(0.75rem, 1.7vw, 1.2rem);
+  }
+
+  .institucional-texto {
+    width: 45%;
+  }
+
+  .institucional h2 span {
+    display: block;
+  }
+}
+
+@media (min-width: 75rem) {
+  .hero-imagem {
+    clip-path: polygon(40% 0, 100% 0, 100% 100%, 9% 100%);
+  }
+}
+
+@media (max-width: 54rem) {
+  .busca-imoveis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .busca-campo {
+    border: 1px solid var(--borda);
+    border-radius: 0.45rem;
+  }
+
+  .busca-campo:last-of-type {
+    border-inline-end: 1px solid var(--borda);
+  }
+}
+
+@media (max-width: 46rem) {
+  .home-cabecalho-conteudo {
+    min-height: 4.25rem;
+    grid-template-columns: 1fr auto;
+    gap: 0.35rem 1rem;
+  }
+
+  .home .menu-alternar:not([hidden]) {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.4rem 0.6rem;
+    border: 1px solid var(--borda);
+    border-radius: 0.45rem;
+    color: var(--grafite);
+    background: var(--branco);
+    cursor: pointer;
+  }
+
+  .home-menu {
+    grid-column: 1 / -1;
+    flex-wrap: wrap;
+    padding-block: 0.25rem 0.75rem;
+  }
+
+  .home-menu ul {
+    justify-content: flex-start;
+  }
+
+  .hero {
+    display: flex;
+    min-height: 0;
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .hero::before,
+  .hero::after {
+    display: none;
+  }
+
+  .hero-conteudo {
+    padding-block: 2.35rem 1.9rem;
+  }
+
+  .hero-texto {
+    max-width: 100%;
+  }
+
+  .hero p {
+    max-width: 22rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.15rem, 7.6vw, 3.3rem);
+  }
+
+  .hero-imagem,
+  .institucional-imagem {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+
+  .hero-imagem {
+    aspect-ratio: 16 / 10;
+    clip-path: polygon(0 8%, 100% 0, 100% 100%, 0 100%);
+  }
+
+  .destaques-lista {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .institucional {
+    display: block;
+  }
+
+  .institucional-imagem {
+    aspect-ratio: 16 / 9;
+    clip-path: polygon(0 0, 100% 0, 100% 91%, 0 100%);
+  }
+
+  .institucional-conteudo {
+    justify-content: flex-start;
+    padding-block: 1.75rem 2rem;
+  }
+
+  .institucional-texto {
+    width: 100%;
+  }
+}
+
+@media (max-width: 34rem) {
+  .home-menu,
+  .home-menu ul {
+    width: 100%;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .home-menu .botao {
+    margin-block-start: 0.25rem;
+  }
+
+  .busca-imoveis,
+  .destaques-lista {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .home-rodape-conteudo {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home .botao,
+  .card-link {
+    transition: none;
+  }
+
+  .card-link:hover {
+    transform: none;
+  }
+}

@@ -3,36 +3,106 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Início | AltoTrama Imóveis</title>
+    <title>AltoTrama Imóveis | Espaços para novos começos</title>
+    <meta name="description" content="Encontre o imóvel que combina com o seu momento de vida. Projeto demonstrativo da RumoTela.">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+    <script src="js/main.js" defer></script>
   </head>
-  <body>
+  <body class="home">
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
-    <header class="cabecalho">
-      <div class="container cabecalho-conteudo">
-        <a class="marca" href="index.html">AltoTrama Imóveis</a>
-        <nav aria-label="Navegação principal">
+    <header class="home-cabecalho">
+      <div class="container home-cabecalho-conteudo">
+        <a class="home-marca" href="index.html">
+          <img src="assets/logos/logo-horizontal.png" width="2172" height="724" alt="AltoTrama Imóveis">
+        </a>
+        <button class="menu-alternar" type="button" aria-expanded="false" aria-controls="menu-principal" hidden>
+          <svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <span>Menu</span>
+        </button>
+        <nav id="menu-principal" class="home-menu" aria-label="Navegação principal">
           <ul>
             <li><a href="index.html" aria-current="page">Início</a></li>
             <li><a href="imoveis.html">Imóveis</a></li>
             <li><a href="sobre.html">Sobre</a></li>
             <li><a href="contato.html">Contato</a></li>
           </ul>
+          <a class="botao botao-contato" href="contato.html">Fale conosco</a>
         </nav>
       </div>
     </header>
 
-    <main class="container" id="conteudo" tabindex="-1">
-      <section aria-labelledby="titulo">
-        <h1 id="titulo">AltoTrama Imóveis</h1>
-        <p>Explore imóveis residenciais em um projeto demonstrativo da agência RumoTela.</p>
-        <a class="acao" href="imoveis.html">Ver imóveis</a>
+    <main id="conteudo" tabindex="-1">
+      <section class="hero" aria-labelledby="titulo">
+        <img class="hero-imagem" src="assets/imagens/residencia-hero.jpg" srcset="assets/imagens/residencia-hero-768.jpg 768w, assets/imagens/residencia-hero.jpg 1536w" sizes="(max-width: 46rem) 100vw, 70vw" width="1536" height="1024" fetchpriority="high" alt="Residência contemporânea com fachada de madeira, portas de vidro e jardim tropical">
+        <div class="container hero-conteudo">
+          <div class="hero-texto">
+            <h1 id="titulo">Espaços para <span>novos começos.</span></h1>
+            <p>Encontre o imóvel que combina com o seu momento de vida.</p>
+            <a class="botao" href="imoveis.html">Explorar imóveis <svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </section>
+
+      <div class="container home-busca">
+        <form id="busca-imoveis" class="busca-imoveis" action="imoveis.html" method="get" role="search" aria-label="Buscar no catálogo de imóveis">
+          <div class="busca-campo">
+            <svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-8 9 8M5 10v10h5v-6h4v6h5V10"/></svg>
+            <label class="visualmente-oculto" for="busca-finalidade">Finalidade</label>
+            <select id="busca-finalidade" name="finalidade" disabled>
+              <option value="">Comprar ou alugar</option>
+            </select>
+          </div>
+          <div class="busca-campo">
+            <svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m3 7 9-4 9 4-9 5-9-5Zm0 5 9 5 9-5M3 17l9 5 9-5"/></svg>
+            <label class="visualmente-oculto" for="busca-tipo">Tipo de imóvel</label>
+            <select id="busca-tipo" name="tipo" disabled>
+              <option value="">Tipo de imóvel</option>
+            </select>
+          </div>
+          <div class="busca-campo">
+            <svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <label class="visualmente-oculto" for="busca-cidade">Cidade</label>
+            <select id="busca-cidade" name="cidade" disabled>
+              <option value="">Cidade</option>
+            </select>
+          </div>
+          <button class="botao" type="submit"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg> Buscar imóveis</button>
+        </form>
+      </div>
+
+      <section class="container destaques" aria-labelledby="titulo-destaques">
+        <h2 class="titulo-secao" id="titulo-destaques">Imóveis em destaque</h2>
+        <p id="estado-destaques" role="status"></p>
+        <noscript><p>Ative o JavaScript para ver os imóveis em destaque.</p></noscript>
+        <ul class="destaques-lista" id="destaques" role="list"></ul>
+      </section>
+
+      <section class="institucional" aria-labelledby="titulo-institucional">
+        <img class="institucional-imagem" src="assets/imagens/varanda-institucional.jpg" srcset="assets/imagens/varanda-institucional-768.jpg 768w, assets/imagens/varanda-institucional.jpg 1536w" sizes="(max-width: 46rem) 100vw, 53vw" width="1536" height="1024" loading="lazy" decoding="async" alt="Varanda com sofá bege, mesa de madeira e plantas tropicais">
+        <div class="container institucional-conteudo">
+          <div class="institucional-texto">
+            <h2 class="titulo-secao" id="titulo-institucional">Seu próximo <span>capítulo começa aqui.</span></h2>
+            <p>Imóveis que unem localização, conforto e qualidade de vida, para você viver novos momentos com mais tranquilidade.</p>
+          </div>
+        </div>
       </section>
     </main>
 
-    <footer class="rodape">
-      <div class="container">
-        <p>Projeto demonstrativo da agência RumoTela. Todos os dados são fictícios.</p>
+    <footer class="home-rodape">
+      <div class="container home-rodape-conteudo">
+        <a class="marca-rodape" href="index.html">
+          <img src="assets/logos/logo-horizontal.png" width="2172" height="724" alt="AltoTrama Imóveis">
+        </a>
+        <nav aria-label="Navegação do rodapé">
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="imoveis.html">Imóveis</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </nav>
+        <p>Projeto demonstrativo da <strong>RumoTela</strong>. Imagens ilustrativas geradas por IA.</p>
       </div>
     </footer>
   </body>

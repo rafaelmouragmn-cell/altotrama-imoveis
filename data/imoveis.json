@@ -8,7 +8,28 @@
     "preco": 485000,
     "area": 78,
     "quartos": 2,
-    "descricao": "Apartamento com varanda, sala integrada à cozinha e espaço para uma pequena estação de trabalho."
+    "descricao": "Apartamento com varanda, sala integrada à cozinha e espaço para uma pequena estação de trabalho.",
+    "finalidade": "comprar",
+    "cidade": "Serra da Arandela",
+    "banheiros": 2,
+    "vagas": 1,
+    "destaque": true,
+    "imagem": "assets/imagens/imoveis/apartamento-terracos-do-vale/01-varanda.webp",
+    "imagemAlt": "Varanda com poltronas de fibra, plantas e vista para prédios e morros arborizados",
+    "galeria": [
+      {
+        "src": "assets/imagens/imoveis/apartamento-terracos-do-vale/01-varanda.webp",
+        "alt": "Varanda com poltronas de fibra, plantas e vista para prédios e morros arborizados"
+      },
+      {
+        "src": "assets/imagens/imoveis/apartamento-terracos-do-vale/02-sala-cozinha.webp",
+        "alt": "Sala integrada à cozinha, com móveis de madeira e uma bancada de trabalho junto à varanda"
+      },
+      {
+        "src": "assets/imagens/imoveis/apartamento-terracos-do-vale/03-quarto.webp",
+        "alt": "Quarto de casal com cabeceira de madeira e janela voltada para morros arborizados"
+      }
+    ]
   },
   {
     "id": "casa-patio-das-nuvens",
@@ -19,6 +40,59 @@
     "preco": 720000,
     "area": 142,
     "quartos": 3,
-    "descricao": "Casa térrea com pátio interno, cozinha aberta e jardim nos fundos."
+    "descricao": "Casa térrea com pátio interno, cozinha aberta e jardim nos fundos.",
+    "finalidade": "comprar",
+    "cidade": "Vale das Nuvens",
+    "banheiros": 3,
+    "vagas": 2,
+    "destaque": true,
+    "imagem": "assets/imagens/imoveis/casa-patio-das-nuvens/01-fachada.webp",
+    "imagemAlt": "Fachada térrea em tons de terracota e bege, com ripado de madeira e garagem coberta",
+    "galeria": [
+      {
+        "src": "assets/imagens/imoveis/casa-patio-das-nuvens/01-fachada.webp",
+        "alt": "Fachada térrea em tons de terracota e bege, com ripado de madeira e garagem coberta"
+      },
+      {
+        "src": "assets/imagens/imoveis/casa-patio-das-nuvens/02-sala-cozinha.webp",
+        "alt": "Sala e cozinha com ilha de madeira e portas de vidro abertas para o pátio interno"
+      },
+      {
+        "src": "assets/imagens/imoveis/casa-patio-das-nuvens/03-jardim.webp",
+        "alt": "Jardim com gramado, folhagens tropicais e mesa junto à fachada dos fundos"
+      }
+    ]
+  },
+  {
+    "id": "apartamento-varanda-do-jacaranda",
+    "titulo": "Apartamento Varanda do Jacarandá",
+    "tipo": "Apartamento",
+    "endereco": "Travessa dos Jacarandás de Prata, 31",
+    "bairro": "Jardim da Arandela",
+    "preco": 3200,
+    "area": 92,
+    "quartos": 3,
+    "descricao": "Apartamento com varanda voltada para o jardim interno, sala iluminada e cozinha integrada.",
+    "finalidade": "alugar",
+    "cidade": "Serra da Arandela",
+    "banheiros": 2,
+    "vagas": 2,
+    "destaque": true,
+    "imagem": "assets/imagens/imoveis/apartamento-varanda-do-jacaranda/01-varanda.webp",
+    "imagemAlt": "Varanda com poltronas e guarda-corpo de vidro voltado para um jardim com jacarandá florido",
+    "galeria": [
+      {
+        "src": "assets/imagens/imoveis/apartamento-varanda-do-jacaranda/01-varanda.webp",
+        "alt": "Varanda com poltronas e guarda-corpo de vidro voltado para um jardim com jacarandá florido"
+      },
+      {
+        "src": "assets/imagens/imoveis/apartamento-varanda-do-jacaranda/02-sala-cozinha.webp",
+        "alt": "Sala integrada à cozinha com bancada clara e portas de vidro voltadas para o jardim"
+      },
+      {
+        "src": "assets/imagens/imoveis/apartamento-varanda-do-jacaranda/03-quarto.webp",
+        "alt": "Quarto de casal com armário de madeira e janela com vista para o jacarandá florido"
+      }
+    ]
   }
 ]

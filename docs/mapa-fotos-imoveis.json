@@ -1,0 +1,26 @@
+{
+  "apartamento-terracos-do-vale": {
+    "capa": "assets/imagens/imoveis/apartamento-terracos-do-vale/01-varanda.webp",
+    "galeria": [
+      "assets/imagens/imoveis/apartamento-terracos-do-vale/01-varanda.webp",
+      "assets/imagens/imoveis/apartamento-terracos-do-vale/02-sala-cozinha.webp",
+      "assets/imagens/imoveis/apartamento-terracos-do-vale/03-quarto.webp"
+    ]
+  },
+  "casa-patio-das-nuvens": {
+    "capa": "assets/imagens/imoveis/casa-patio-das-nuvens/01-fachada.webp",
+    "galeria": [
+      "assets/imagens/imoveis/casa-patio-das-nuvens/01-fachada.webp",
+      "assets/imagens/imoveis/casa-patio-das-nuvens/02-sala-cozinha.webp",
+      "assets/imagens/imoveis/casa-patio-das-nuvens/03-jardim.webp"
+    ]
+  },
+  "apartamento-varanda-do-jacaranda": {
+    "capa": "assets/imagens/imoveis/apartamento-varanda-do-jacaranda/01-varanda.webp",
+    "galeria": [
+      "assets/imagens/imoveis/apartamento-varanda-do-jacaranda/01-varanda.webp",
+      "assets/imagens/imoveis/apartamento-varanda-do-jacaranda/02-sala-cozinha.webp",
+      "assets/imagens/imoveis/apartamento-varanda-do-jacaranda/03-quarto.webp"
+    ]
+  }
+}
